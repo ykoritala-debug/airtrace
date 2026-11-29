@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIRTRACE - Air quality intelligence</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="logo">A</span><div><h1>AIRTRACE</h1><small>Monitor the air. Investigate the evidence.</small></div></div>
+  <form id="search-form" class="search" role="search" autocomplete="off">
+    <input id="search-input" type="search" placeholder="Search a city or area in India..." aria-label="Search location">
+    <button type="submit">Search</button>
+    <div id="search-results" class="search-results"></div>
+  </form>
+  <span id="status">Loading stations...</span>
+</header>
+<div id="layout">
+  <div id="map" aria-label="India air quality map"></div>
+  <aside id="panel"><div class="empty"><div class="empty-icon">&#9728;</div><h2>Select a station</h2><p class="hint">Click any dot on the map, or search for a place, to see live air quality, probable sources, forecast and alerts.</p></div></aside>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

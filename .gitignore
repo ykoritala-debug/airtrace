@@ -1,0 +1,21 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Large video files
+*.mp4
+
+# Other generated files
+.DS_Store
